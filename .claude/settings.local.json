@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /Users/huasheng/.claude/skills/technical-spec-design/scripts && rm -rf node_modules package.json package-lock.json tsconfig.json generate_spec.ts validate.ts && chmod +x generate_spec.py validate.py)"
+    ]
+  }
+}
